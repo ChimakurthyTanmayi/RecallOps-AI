@@ -1,0 +1,6 @@
+{
+  "name": "RecallOps AI",
+  "description": "Intelligent Incident Response & Memory System powered by Google Gemini and Hindsight by Vectorize.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
